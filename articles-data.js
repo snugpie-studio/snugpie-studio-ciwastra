@@ -1,42 +1,17 @@
 const ARTICLES = [
-    {
-        slug: "tips-foto-keluarga-anak-aktif-snugpie-studio",
-        title: "Cerita di Balik Sesi Foto Keluarga dengan Si Kecil yang Super Aktif",
-        category: "Behind The Lens",
+   {
+        slug: "mahasiswa-dkv-digitech-university-snugpie-studio",
+        url: "artikel-praktikum-dkv-digitech-university.html",
+        title: "Dari Tempat Bekerja Menjadi Ruang Belajar: Cerita Seru Mahasiswa DKV Digitech University di Snugpie Studio",
+        category: "Kolaborasi & Edukasi",
         date: "24 Desember 2026",
         author: "Vicky Ahmad Kautsar Azzaki",
-        image: "srv-family.JPG",
-        excerpt: "Menghadapi anak kecil yang sulit diam saat sesi foto keluarga butuh kesabaran ekstra dan pendekatan bermain. Ini cara tim Snugpie mengatasinya.",
+        image: "digitech-produk.webp",
+        excerpt: "Lantai satu Snugpie Studio berubah menjadi laboratorium kreatif saat mahasiswa DKV Digitech University menjalani praktikum fotografi produk bersama Vicky Ahmad Kautsar Azzaki.",
         content: `
-            <p>Sesi foto keluarga sering kali menjadi momen yang paling ditunggu, tetapi juga penuh tantangan—terutama ketika ada si kecil yang sedang dalam fase super aktif dan sulit diarahkan.</p>
-            <p>Di <strong>Snugpie Self Studio</strong>, kami memahami bahwa memaksa anak untuk duduk manis dan tersenyum ke kamera justru bisa membuat suasana jadi tegang. Karena itu, pendekatan yang kami pakai adalah membiarkan anak tetap merasa nyaman dan menganggap sesi foto seperti waktu bermain.</p>
-            <h3>Trik Sederhana yang Kami Terapkan</h3>
-            <ul>
-                <li><strong>Beri jeda adaptasi:</strong> Biarkan anak berkeliling dan mengenal ruang studio beberapa menit sebelum kamera mulai memotret.</li>
-                <li><strong>Ajak bermain, bukan berpose:</strong> Arahkan orang tua untuk bercanda atau mengajak interaksi kecil agar ekspresi natural tertangkap secara spontan.</li>
-                <li><strong>Waktu sesi yang fleksibel:</strong> Dengan suasana studio yang hangat di Ciwastra, Bandung, keluarga tidak perlu merasa terburu-buru atau canggung.</li>
-            </ul>
-            <p>Hasilnya? Foto keluarga yang mungkin tidak selalu "rapi sempurna", tetapi justru penuh tawa asli dan cerita yang akan selalu hangat untuk dikenang.</p>
+            <p>Biasanya, hari-hari kami di Snugpie Studio dipenuhi oleh tawa pelanggan yang asyik bergaya bebas di depan kamera dengan remote di tangan, atau suara langkah kaki yang naik ke lantai dua menuju area makan. Namun, minggu ini suasana di lantai satu kami terasa sedikit berbeda—lebih ramai, penuh diskusi seru, dan dipenuhi aura semangat belajar.</p>
+            <p>Ruangan kami kedatangan tamu spesial: para mahasiswa Desain Komunikasi Visual (DKV) dari Digitech University. Mereka datang bukan sekadar untuk berfoto santai, melainkan untuk membawa kelas mereka keluar dari kampus dan menjalani praktikum fotografi produk secara langsung.</p>
+            <p>Dipandu langsung oleh Vicky Ahmad Kautsar Azzaki—yang di kampus berperan sebagai dosen DKV sekaligus menjadi sosok di balik berdirinya rumah kami ini—sudut-sudut studio pun berubah menjadi laboratorium kreatif. Di sini, kami menyaksikan bagaimana mahasiswa mulai sibuk menata properti, mengatur arah cahaya agar tekstur produk terlihat hidup, hingga berdiskusi serius soal komposisi visual. Tidak ada slide presentasi atau catatan kaku, hanya eksperimen nyata, trial and error, dan momen "aha!" saat jepretan mereka berhasil memuaskan mata.</p>
+            <p>Bagi kami di Snugpie Studio, momen seperti ini mengingatkan kembali pada alasan mengapa tempat ini dibangun. Kami tidak pernah ingin sekadar menjadi ruang foto mandiri biasa. Bersama Vicky Ahmad Kautsar Azzaki, kami ingin pintu kami selalu terbuka menjadi ruang kolaborasi—tempat di mana teori bertemu praktik, dan di mana setiap orang, mulai dari keluarga yang ingin menyimpan kenangan hingga mahasiswa yang sedang mengasah keahliannya, bisa pulang membawa cerita serta hasil terbaik.</p>
         `
     },
-    {
-        slug: "praktikum-foto-produk-mahasiswa-dkv-digitech-university",
-        title: "Praktikum Foto Produk Mahasiswa DKV Digitech University di Snugpie Studio",
-        category: "Workshop & Edukasi",
-        date: "24 Desember 2026",
-        author: "Vicky Ahmad Kautsar Azzaki",
-        image: "srv-product.jpg",
-        excerpt: "Mengaplikasikan teori pencahayaan dan komposisi langsung di studio profesional sebagai bagian dari pembelajaran fotografi produk.",
-        content: `
-            <p>Belajar fotografi produk tidak cukup hanya dari teori di dalam kelas. Mahasiswa perlu merasakan langsung bagaimana arah cahaya, tekstur properti, dan sudut pengambilan gambar memengaruhi karakter sebuah produk.</p>
-            <p>Sebagai dosen DKV di <strong>Digitech University</strong>, saya mengajak mahasiswa untuk melaksanakan sesi praktikum langsung di <strong>Snugpie Self Studio</strong>, Ciwastra, Bandung. Melalui kegiatan ini, ruang studio tidak hanya berfungsi untuk layanan komersial, tetapi juga sebagai laboratorium kreatif.</p>
-            <h3>Apa yang Dipelajari Selama Sesi?</h3>
-            <ul>
-                <li><strong>Pengaturan hard light & soft light:</strong> Memahami kapan harus menggunakan cahaya tegas dan kapan perlu cahaya lembut sesuai target pasar produk.</li>
-                <li><strong>Styling & komposisi:</strong> Menata elemen pendukung agar produk utama tetap menjadi fokus visual (focal point).</li>
-                <li><strong>Workflow produksi:</strong> Mulai dari tethering, evaluasi hasil di layar, hingga seleksi foto siap olah.</li>
-            </ul>
-            <p>Kolaborasi antara dunia akademik dan praktik studio seperti ini adalah bagian dari upaya kami menghadirkan pengalaman belajar yang relevan dan aplikatif.</p>
-        `
-    }
-];
